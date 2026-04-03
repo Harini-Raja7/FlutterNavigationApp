@@ -1,0 +1,99 @@
+Analyzing navigation_app...                                     
+
+   info - The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\core\constants\app_colors.dart:1:8 - unnecessary_import
+  error - Target of URI doesn't exist: 'app_colors.dart' - lib\core\theme\app_theme.dart:3:8 - uri_does_not_exist
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:14:18 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:15:20 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:16:19 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:17:18 - undefined_identifier
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme\app_theme.dart:18:9 - deprecated_member_use
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:18:21 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:19:16 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:21:20 - undefined_identifier
+   info - 'onBackground' is deprecated and shouldn't be used. Use onSurface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme\app_theme.dart:22:9 - deprecated_member_use
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:22:23 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:24:32 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:25:34 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:25:61 - undefined_identifier
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\core\theme\app_theme.dart:26:18 - argument_type_not_assignable
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:27:16 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:34:28 - undefined_identifier
+  error - Invalid constant value - lib\core\theme\app_theme.dart:47:47 - invalid_constant
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:47:47 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:49:18 - undefined_identifier
+  error - Invalid constant value - lib\core\theme\app_theme.dart:58:45 - invalid_constant
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:58:45 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:59:21 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:61:26 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:62:54 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:75:18 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:76:20 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:77:19 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:78:18 - undefined_identifier
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme\app_theme.dart:79:9 - deprecated_member_use
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:79:21 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:80:16 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:82:20 - undefined_identifier
+   info - 'onBackground' is deprecated and shouldn't be used. Use onSurface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme\app_theme.dart:83:9 - deprecated_member_use
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:83:23 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:85:32 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:86:34 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:86:62 - undefined_identifier
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\core\theme\app_theme.dart:87:18 - argument_type_not_assignable
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:88:16 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:95:28 - undefined_identifier
+  error - Invalid constant value - lib\core\theme\app_theme.dart:108:47 - invalid_constant
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:108:47 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:110:18 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:120:26 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:121:54 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:145:34 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:146:32 - undefined_identifier
+warning - The value of the local variable 'textColor' isn't used - lib\core\theme\app_theme.dart:147:11 - unused_local_variable
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:147:32 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:147:60 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:148:32 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:148:62 - undefined_identifier
+  error - Invalid constant value - lib\core\theme\app_theme.dart:163:45 - invalid_constant
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:163:45 - undefined_identifier
+  error - Invalid constant value - lib\core\theme\app_theme.dart:167:45 - invalid_constant
+  error - Undefined name 'AppColors' - lib\core\theme\app_theme.dart:167:45 - undefined_identifier
+warning - Unused import: '../../widgets/glass_card.dart' - lib\screens\auth\otp_screen.dart:10:8 - unused_import
+   info - Don't use 'BuildContext's across async gaps - lib\screens\auth\otp_screen.dart:88:46 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\auth\otp_screen.dart:115:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\auth\otp_screen.dart:123:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\auth\otp_screen.dart:128:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\auth\otp_screen.dart:179:58 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\auth\otp_screen.dart:242:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\auth\otp_screen.dart:244:38 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\auth\phone_screen.dart:118:54 - deprecated_member_use
+warning - Unused import: 'dart:convert' - lib\screens\home\home_screen.dart:2:8 - unused_import
+warning - Unused import: '../../services/location_service.dart' - lib\screens\home\home_screen.dart:12:8 - unused_import
+   info - 'setMapStyle' is deprecated and shouldn't be used. Use GoogleMap.style instead - lib\screens\home\home_screen.dart:95:28 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\home\home_screen.dart:260:24 - prefer_const_constructors
+warning - Unused import: '../../widgets/app_button.dart' - lib\screens\navigation_screen\navigation_screen.dart:9:8 - unused_import
+   info - 'setMapStyle' is deprecated and shouldn't be used. Use GoogleMap.style instead - lib\screens\navigation_screen\navigation_screen.dart:78:16 - deprecated_member_use
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\screens\navigation_screen\navigation_screen.dart:143:21 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\screens\navigation_screen\navigation_screen.dart:231:34 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\navigation_screen\navigation_screen.dart:298:51 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\splash\splash_screen.dart:124:30 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\screens\splash\splash_screen.dart:125:35 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\screens\splash\splash_screen.dart:126:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\splash\splash_screen.dart:137:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\splash\splash_screen.dart:139:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\splash\splash_screen.dart:203:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\splash\splash_screen.dart:226:26 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\splash\splash_screen.dart:272:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\app_button.dart:84:48 - deprecated_member_use
+warning - Unused import: '../core/constants/app_colors.dart' - lib\widgets\glass_card.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\glass_card.dart:38:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\glass_card.dart:42:36 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\widgets\location_bottom_sheet.dart:51:29 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\permission_screen.dart:44:50 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\widgets\permission_screen.dart:89:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\widgets\permission_screen.dart:91:30 - prefer_const_constructors
+warning - Unused import: '../core/utils/extensions.dart' - lib\widgets\route_info_card.dart:4:8 - unused_import
+   info - Use 'const' with the constructor to improve performance - lib\widgets\route_info_card.dart:50:29 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\route_info_card.dart:136:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\route_info_card.dart:138:41 - deprecated_member_use
+

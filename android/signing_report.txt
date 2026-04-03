@@ -1,0 +1,57 @@
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Task :app:signingReport
+Variant: debug
+Config: debug
+Store: C:\Users\harin\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 82:BB:85:48:AD:2C:8A:88:3F:AD:91:F7:CE:C5:0A:D6
+SHA1: 56:3A:93:82:09:7E:0C:3F:C3:28:25:A0:A8:4D:AA:66:AF:6B:69:03
+SHA-256: 88:73:62:DA:E0:AD:23:44:29:D7:52:64:24:3F:47:3B:CE:61:B8:27:66:9D:B5:EF:E2:34:37:B0:25:9B:BF:2B
+Valid until: Sunday, 18 July, 2055
+----------
+Variant: release
+Config: debug
+Store: C:\Users\harin\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 82:BB:85:48:AD:2C:8A:88:3F:AD:91:F7:CE:C5:0A:D6
+SHA1: 56:3A:93:82:09:7E:0C:3F:C3:28:25:A0:A8:4D:AA:66:AF:6B:69:03
+SHA-256: 88:73:62:DA:E0:AD:23:44:29:D7:52:64:24:3F:47:3B:CE:61:B8:27:66:9D:B5:EF:E2:34:37:B0:25:9B:BF:2B
+Valid until: Sunday, 18 July, 2055
+----------
+Variant: profile
+Config: debug
+Store: C:\Users\harin\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 82:BB:85:48:AD:2C:8A:88:3F:AD:91:F7:CE:C5:0A:D6
+SHA1: 56:3A:93:82:09:7E:0C:3F:C3:28:25:A0:A8:4D:AA:66:AF:6B:69:03
+SHA-256: 88:73:62:DA:E0:AD:23:44:29:D7:52:64:24:3F:47:3B:CE:61:B8:27:66:9D:B5:EF:E2:34:37:B0:25:9B:BF:2B
+Valid until: Sunday, 18 July, 2055
+----------
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\harin\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 82:BB:85:48:AD:2C:8A:88:3F:AD:91:F7:CE:C5:0A:D6
+SHA1: 56:3A:93:82:09:7E:0C:3F:C3:28:25:A0:A8:4D:AA:66:AF:6B:69:03
+SHA-256: 88:73:62:DA:E0:AD:23:44:29:D7:52:64:24:3F:47:3B:CE:61:B8:27:66:9D:B5:EF:E2:34:37:B0:25:9B:BF:2B
+Valid until: Sunday, 18 July, 2055
+----------
+
+[Incubating] Problems report is available at: file:///C:/Users/harin/Desktop/navigation_app/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.12/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 3s
+5 actionable tasks: 1 executed, 4 up-to-date

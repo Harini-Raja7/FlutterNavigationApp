@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "879980409089",
+    "project_id": "navflow-2f2c3",
+    "storage_bucket": "navflow-2f2c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879980409089:android:2ef6fda9e343cd990beb00",
+        "android_client_info": {
+          "package_name": "com.navapp.navigation_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqoCyTJnNod9bzbegOKhTczKzlKYmVoDY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
